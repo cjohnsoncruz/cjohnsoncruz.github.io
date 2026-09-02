@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: <a href='#'></a> Neuroscience Postdoctoral Research Scientist at UCSF. Socials are linked below.
+subtitle: <a href='#'></a> 
 
 profile:
   align: right
@@ -18,19 +18,21 @@ social: true # includes social icons at the bottom of the page
 
 ## Who am I?
 
-I am a neuroscientist with 7 years of experience in experimental design, data science, and deep/machine learning. I've worked with various forms of biological data, including wearable sensor time-series data during my Data Analysis internship at Evidation Health and neural time-series data for my PhD research, where I used deep and machine learning to analyze neural representations during cognitive flexiblity.
+I am a neuroscientist with 8 years of experience in experimental design, data science, and deep/machine learning. I've worked with various forms of biological data, including wearable sensor time-series data during my Data Analysis internship at Evidation Health and neural time-series data for my PhD research, where I used deep and machine learning to analyze neural representations during cognitive flexiblity.
 
 I'm skilled at building/optimizing analysis pipelines to independently distill insights from complex biological datasets and communicate them to cross-functional audiences. I'm driven to produce meaningful and actionable insight from data; I've spent years in self-directed study to add to my analytical toolbox.
 
 ## Projects
 
-1. <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1"> My manuscript "Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility" is now on bioRxiv </a>!
+1. <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1"> My manuscript "Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility" is on bioRxiv, in revision at Nature Communications. </a>!
 
-2. <a href="http://www.moviesofsanfrancisco.info/"> I recently created an interactive map of film locations in San Francisco as a side project. Check it out here! </a>
+2. I most recently completed Bluedot's Technical AI Safety Project, where I released a <a href="https://carlosjohnsoncruz.substack.com/p/does-an-evaluation-awareness-probe"> blog post on my replication of an arXiv paper </a>(Devbunova, arXiv 2603.19426) that studied how a lack of prompt text diversity can cause linear probes to confound evaluation/deployment status with textual format.
 
-3. Open source post hoc statistical annotation in development: <a href="https://github.com/cjohnsoncruz/plot_posthoc_test" target="_blank" rel="noopener noreferrer">Link to /plot_stat_annot repo</a>
+3. <a href="http://www.moviesofsanfrancisco.info/"> I recently created an interactive map of film locations in San Francisco as a side project. Check it out here! </a>
 
-4. <a href="https://soundcloud.com/djcarloscruzsf" target="_blank" rel="noopener noreferrer">I also DJ in my spare time. </a>
+4. Open source post hoc statistical annotation in development: <a href="https://github.com/cjohnsoncruz/plot_posthoc_test" target="_blank" rel="noopener noreferrer">Link to /plot_stat_annot repo</a>
+
+5. <a href="https://soundcloud.com/djcarloscruzsf" target="_blank" rel="noopener noreferrer">I also DJ in my spare time. </a>
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
