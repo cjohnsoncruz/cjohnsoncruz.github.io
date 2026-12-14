@@ -2,7 +2,17 @@
   type: map
   contents:
     - name: Full Name
-      value: Carlos Johnson-Cruz
+      value: Carlos Johnson-Cruz, PhD
+    - name: Profession
+      value: Neuroscientist
+    - name: Email
+      value: <a href="mailto:cjohnsoncruz@gmail.com">cjohnsoncruz@gmail.com</a>
+    - name: Phone
+      value: <a href="tel:(408)307-0454">(408)307-0454</a>
+    - name: Website
+      value: <a href="https://cjohnsoncruz.github.io">https://cjohnsoncruz.github.io</a>
+    - name: Summary
+      value: Neuroscientist with expertise deploying machine learning to solve biological problems
     - name: Languages
       value: English, Spanish
 
@@ -11,7 +21,7 @@
   contents:
     - title: Neuroscience Research Scientist
       institution: University of California, San Francisco
-      year: 2024-Present
+      year: 2024.09-Present
       description:
         - Develop and iterate Python machine learning models to quantify information encoding in 1TB+ of neuroimaging time-series data using classification and clustering
         - Build ETL data pipelines in Python to optimize model accuracy on class-imbalanced datasets
