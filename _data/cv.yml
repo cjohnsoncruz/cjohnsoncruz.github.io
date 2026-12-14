@@ -1,91 +1,99 @@
-- title: General Information
-  type: map
+- title: Profile
+  type: list
   contents:
-    - name: Full Name
-      value: Carlos Johnson-Cruz, PhD
-    - name: Profession
-      value: Neuroscientist
-    - name: Email
-      value: <a href="mailto:cjohnsoncruz@gmail.com">cjohnsoncruz@gmail.com</a>
-    - name: Phone
-      value: <a href="tel:(408)307-0454">(408)307-0454</a>
-    - name: Website
-      value: <a href="https://cjohnsoncruz.github.io">https://cjohnsoncruz.github.io</a>
-    - name: Summary
-      value: Neuroscientist with expertise deploying machine learning to solve biological problems
-    - name: Languages
-      value: English, Spanish
+    - >-
+      <strong>Carlos Johnson-Cruz, PhD</strong><br>
+      San Francisco, CA<br>
+      <a href="mailto:cjohnsoncruz@gmail.com">cjohnsoncruz@gmail.com</a>
+      <a class="ml-2" href="https://github.com/cjohnsoncruz">GitHub</a>
+      <a class="ml-2" href="https://cjohnsoncruz.github.io/">Website</a>
+    - >-
+      I’m a computational neuroscientist with eight years of experience studying neural populations.
+      I designed experiments and used PyTorch models to study how prefrontal neurons encode information
+      during flexible behavior. I also tested interpretability probes in Llama.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Neuroscience Research Scientist
-      institution: University of California, San Francisco
-      year: 2024.09-Present
+    - title: Independent LLM Researcher
+      year: Jan 2026 – Present
       description:
-        - Develop and iterate Python machine learning models to quantify information encoding in 1TB+ of neuroimaging time-series data using classification and clustering
-        - Build ETL data pipelines in Python to optimize model accuracy on class-imbalanced datasets
-        - Craft rigorous statistical analysis and hypothesis testing to evaluate significance of results
+        - >-
+          Reproduced and extended an arXiv study of Llama-3.1-8B showing that differences in prompt format
+          can confound probes for evaluation awareness. Built a text-only baseline classifier and added
+          statistical permutation tests.
+        - >-
+          Published the <a href="https://github.com/cjohnsoncruz/bluedot-eval-awareness-transfer">research code</a>
+          and a <a href="https://carlosjohnsoncruz.substack.com/p/does-an-evaluation-awareness-probe">summary of the replication and extension results</a>.
+        - >-
+          Completed BlueDot Impact’s Technical AI Safety course, including 30+ hours of group discussion
+          on alignment, reinforcement learning from human feedback (RLHF), evaluations, red-teaming,
+          mechanistic interpretability, and AI control.
 
-    - title: Neuroscience PhD Candidate
-      institution: University of California, San Francisco
-      year: 2017-2024
+    - title: Systems Neuroscience Question Writer and Evaluator
+      institution: Outlier.ai
+      year: Oct 2024 – May 2025
       description:
-        - Planned and executed experiments to study how neural mutations can impair cognitive processing
-        - Refactored legacy MATLAB codebases, increasing efficiency and speeding up data processing by 30x
-        - Crafted statistical analysis and visualizations, presenting findings to internal and external audiences
+        - Wrote expert-level systems neuroscience questions and used rubrics to identify where frontier AI models struggled.
 
-    - title: Data Analyst Intern
+    - title: Postdoctoral Scholar
+      institution: University of California, San Francisco
+      location: San Francisco, CA
+      year: Sep 2024 – Sep 2025
+      description:
+        - Used PyTorch autoencoders to detect previously unobserved patterns of prefrontal neural activity in mutant mice.
+        - Built reusable Python pipelines to process 3 TB of longitudinal neural and behavioral data, reducing preprocessing time from days to hours.
+        - Used support vector machine (SVM) decoders and zero-shot generalization analyses to quantify neural dynamics during cognitive tasks. Reduced model training time by 90% with parallel computing.
+
+    - title: PhD Researcher, Computational &amp; Systems Neuroscience
+      institution: University of California, San Francisco
+      location: San Francisco, CA
+      year: Jul 2017 – Sep 2024
+      description:
+        - >-
+          Designed longitudinal experiments to test how circuit perturbations alter prefrontal task coding
+          during flexible behavior. The <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1">first-author preprint</a>
+          is in revision at <em>Nature Communications</em>.
+        - Established the lab’s first single-photon calcium imaging workflow and recorded neural activity over several weeks in 50+ freely moving mice. The work included stereotaxic surgery, behavioral synchronization, cell extraction, and quality control.
+        - Developed neural population analysis pipelines combining unsupervised clustering, decoding, bootstrapping, permutation-based inference, and longitudinal time-series analysis.
+
+    - title: Data Analysis Intern
       institution: Evidation Health
-      year: 2022
+      location: San Mateo, CA
+      year: Jun 2022 – Aug 2022
       description:
-        - Analyzed wearable sensor data using Python and SQL, quantifying data distribution stability
-        - Developed and communicated data-driven recommendations for mitigating data reliability issues to internal cross-functional teams
+        - Used SQL and Python to create data quality guidelines to ensure 99.9% stability for real-time illness detection models.
 
-    - title: Data Science Honors Fellow
-      institution: Correlation One
-      year: 2020-2021
-      description:
-        - Led team of 4 in analyzing COVID-19 spread effects on state-level business revenue, using Python
-        - Created data visualizations, presenting findings during Correlation One capstone symposium
-
-- title: Honors and Awards
-  type: time_table
+- title: Skills
+  type: list
   contents:
-    - year: 2017
-      items:
-        - Undergraduate Thesis Honors
-    - year: 2018
-      items:
-        - IMSD Award
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Computational Neuroscience
-      items:
-        - Prefrontal Cortex encoding of Cognitive Variables
-    - title: Neuropsychiatric Disorders
-      items:
-        - Neurobiological loci of impairment in neuropsychiatric disorders
+    - >-
+      <strong>Computational neuroscience and modeling</strong><br>
+      Neural population decoding, dimensionality reduction, cross-condition generalization, time-series analysis,
+      signal processing, permutation testing, clustering, and experimental design
+    - >-
+      <strong>Machine learning and programming</strong><br>
+      Python (PyTorch, scikit-learn, pandas, NumPy), MATLAB, SQL, Git, and AWS
 
 - title: Education
   type: time_table
   contents:
     - title: PhD in Neuroscience
       institution: University of California, San Francisco
-      year: 2024
-      description:
-        - Relevant courses- Deep Learning in Python, Neural Data Analysis, Experimental Design
+      year: 2017 – 2024
+      maindescription: GPA 3.96
 
-    - title: BA in Neuroscience, cum laude honors
+    - title: Data Science Fellowship
+      institution: Correlation One
+      year: 2020 – 2021
+
+    - title: BA in Neuroscience
       institution: Amherst College
-      year: 2017
-      description:
-        - Relevant courses- Calculus, Intermediate Statistics, Biochemistry, Computer Science
-        - Studied abroad at the Central University of Tibetan Studies in Sarnath, India (Winter Term, 2016)
+      year: 2013 – 2017
 
-- title: Other Interests
+- title: Publications
   type: list
   contents:
-    - <u>Hobbies:</u> DJing
+    - >-
+      <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1">Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility</a>.<br>
+      First author, in revision at <em>Nature Communications</em>.
