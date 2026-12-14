@@ -52,8 +52,8 @@
       description:
         - >-
           Designed longitudinal experiments to test how circuit perturbations alter prefrontal task coding
-          during flexible behavior. The <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1">first-author preprint</a>
-          is in revision at <em>Nature Communications</em>.
+          during flexible behavior. Our <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1">preprint is available on bioRxiv</a>.
+          The manuscript is in revision at <em>Nature Communications</em>.
         - Established the lab’s first single-photon calcium imaging workflow and recorded neural activity over several weeks in 50+ freely moving mice. The work included stereotaxic surgery, behavioral synchronization, cell extraction, and quality control.
         - Developed neural population analysis pipelines combining unsupervised clustering, decoding, bootstrapping, permutation-based inference, and longitudinal time-series analysis.
 
@@ -96,4 +96,4 @@
   contents:
     - >-
       <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1">Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility</a>.<br>
-      First author, in revision at <em>Nature Communications</em>.
+      First author. Preprint posted on bioRxiv on August 11, 2025. The manuscript is in revision at <em>Nature Communications</em>.

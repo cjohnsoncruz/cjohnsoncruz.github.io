@@ -24,7 +24,7 @@ I'm skilled at building/optimizing analysis pipelines to independently distill i
 
 ## Projects
 
-1. <a href="https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1"> My manuscript "Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility" is on bioRxiv, in revision at Nature Communications. </a>!
+1. Our preprint, [Circuit inhibition promotes the dynamic reorganization of prefrontal task encoding to support cognitive flexibility](https://www.biorxiv.org/content/10.1101/2025.08.09.669414v1), is available on bioRxiv. The manuscript is in revision at *Nature Communications*.
 
 2. I most recently completed Bluedot's Technical AI Safety Project, where I released a <a href="https://carlosjohnsoncruz.substack.com/p/does-an-evaluation-awareness-probe"> blog post on my replication of an arXiv paper </a>(Devbunova, arXiv 2603.19426) that studied how a lack of prompt text diversity can cause linear probes to confound evaluation/deployment status with textual format.
 
@@ -50,5 +50,5 @@ I'm skilled at building/optimizing analysis pipelines to independently distill i
 
 </div>
 <div class="caption">
-    Samples of data and analysis results (manuscript in development)
+    Neural recordings and analysis results from our study of cognitive flexibility.
 </div>
